@@ -1,0 +1,5 @@
+node_modules/
+.env
+docker-compose.override.yml
+.docker/
+postman_colection.json
